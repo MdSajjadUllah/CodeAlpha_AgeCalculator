@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Premium Age Calculator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="toggle" onclick="toggleTheme()">🌙</div>
+
+<div class="container">
+    <h1>Age Calculator</h1>
+
+    <div class="input-box">
+        <input type="date" id="dob" onchange="calculateAge()">
+        <button onclick="calculateAge()">Calculate</button>
+    </div>
+
+    <div id="error"></div>
+
+    <div class="result">
+        <div class="box">
+            <h2 id="years">0</h2>
+            <p>Years</p>
+        </div>
+        <div class="box">
+            <h2 id="months">0</h2>
+            <p>Months</p>
+        </div>
+        <div class="box">
+            <h2 id="days">0</h2>
+            <p>Days</p>
+        </div>
+    </div>
+
+    <div class="total-days" id="totalDays"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
